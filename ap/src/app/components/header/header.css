@@ -1,0 +1,10 @@
+header {
+  width: 1000px;
+  font-size: 35px;
+  margin: auto;
+  color: wheat;
+  background-color: teal;
+  padding: 20px;
+  display: flex;
+  flex-direction: row-reverse;
+}
