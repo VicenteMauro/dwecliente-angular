@@ -1,0 +1,10 @@
+footer {
+    width: 95.5vw;
+    font-size: 35px;
+    margin: auto;
+    color: teal;
+    background-color: wheat;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
